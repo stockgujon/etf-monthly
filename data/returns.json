@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T23:20:18+08:00",
+ "updatedAt": "2026-12-30T05:53:58+08:00",
  "baseline": "2024-12",
  "latest": {
   "twse": "2026-12-29",
@@ -341,7 +341,7 @@
    "ratio": 8
   }
  ],
- "themesUpdatedAt": "2026-12-23",
+ "themesUpdatedAt": "2026-12-30",
  "etfs": {
   "0050": {
    "name": "元大台灣50",
